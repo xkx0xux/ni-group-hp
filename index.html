@@ -447,6 +447,21 @@ html:not(.js) .hd__menu{display:none}
 .ledger__foot{text-transform:none;font-family:var(--sans);font-size:var(--t-small);letter-spacing:0}
 .ledger__row{grid-template-columns:2rem 1.7fr 1fr 1.6fr .8fr;column-gap:14px}
 .ledger__row .nm{overflow-wrap:anywhere}
+.lic{grid-column:5/13;margin-top:4vh}
+.lic__h{margin-bottom:.4rem}.lic__h span{font-family:var(--sans);text-transform:none;letter-spacing:.08em;margin-left:.6em}
+.lic__grp{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,11fr);column-gap:20px;padding:1.6rem 0 1.4rem;border-top:1px solid var(--hair)}
+.lic__grp:last-child{border-bottom:1px solid var(--hair)}
+.lic__co{font-family:var(--serif);font-size:var(--t-body);color:var(--ink);line-height:1.6}
+.lic__co .n{display:inline-block;width:2rem;font-family:var(--mono);font-size:var(--t-label);color:var(--acc);letter-spacing:var(--ls-label)}
+.lic__name{font-family:var(--mono);font-size:var(--t-label);color:var(--mut);letter-spacing:.14em;line-height:1.9;margin:.25rem 0 .5rem}
+.lic__list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+.lic__list--one{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.lic__list div{display:grid;grid-template-columns:4.6em minmax(0,1fr);align-items:baseline;column-gap:14px;padding:.62rem 0;border-bottom:1px dotted rgba(28,18,51,.22)}
+.lic__list div:last-child{border-bottom:0}
+.lic__list dt{font-size:var(--t-small);color:var(--mut);letter-spacing:.06em}
+.lic__list dd{margin:0;font-family:var(--serif);font-size:var(--t-body);color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:0;line-height:1.5}
+.lic__list dd span{white-space:nowrap}
+@media(max-width:900px){.lic{grid-column:1/13}.lic__grp{grid-template-columns:1fr;row-gap:.2rem}.lic__list,.lic__list--one{grid-template-columns:1fr}}
 /* Portrait folios: faces at generous scale; second folio steps down and in. */
 .leaders{padding:4vh var(--gut) 16vh;background:var(--paper)}
 .leaders__head{display:flex;justify-content:space-between;align-items:center;gap:24px;border-top:1px solid var(--hair);padding-top:30px;margin-bottom:8vh}
@@ -989,7 +1004,12 @@ ol.process-diagram{--process-columns:4;display:grid;grid-template-columns:repeat
     <div class="ledger__row"><span class="ledger__line"></span><span class="n">02</span><span class="nm">株式会社 New bloom</span><span class="dm">HR &amp; BPO</span><span class="sv">BPO ・ 採用支援 ・ 営業支援</span><span class="ar">全国</span></div>
     <div class="ledger__row"><span class="ledger__line"></span><span class="n">03</span><span class="nm">株式会社 New creation</span><span class="dm">Construction</span><span class="sv">外壁 ・ 空調 ・ クリーニング ／ 自社施工</span><span class="ar">一都三県</span></div>
   </div>
-  <p class="ledger__foot">株式会社New innovation（NI GROUP 本社）<br>法人番号 3040001130608<br>第一種フロン類充填回収業者登録<br>神奈川県　神（気水）第1-4981号<br>東京都　13108382<br>埼玉県　埼玉県知事 第19120405号<br>千葉県　12A005255<br>長野県　2011571<br><br>株式会社New bloom<br>有料職業紹介事業 許可番号 13-ユ-317941</p>
+  <p class="ledger__foot">株式会社New innovation（NI GROUP 本社）<br>法人番号 3040001130608</p>
+  <div class="lic">
+    <p class="sl lic__h">Licenses<span>許可・登録</span></p>
+    <div class="lic__grp"><p class="lic__co"><span class="n">01</span>株式会社 New innovation</p><div class="lic__body"><p class="lic__name">第一種フロン類充填回収業者 登録</p><dl class="lic__list"><div><dt>神奈川県</dt><dd><span>神（気水）第1-4981号</span></dd></div><div><dt>東京都</dt><dd><span>13108382</span></dd></div><div><dt>埼玉県</dt><dd><span>埼玉県知事</span> <span>第19120405号</span></dd></div><div><dt>千葉県</dt><dd><span>12A005255</span></dd></div><div><dt>長野県</dt><dd><span>2011571</span></dd></div></dl></div></div>
+    <div class="lic__grp"><p class="lic__co"><span class="n">02</span>株式会社 New bloom</p><div class="lic__body"><p class="lic__name">有料職業紹介事業 許可</p><dl class="lic__list lic__list--one"><div><dt>許可番号</dt><dd>13-ユ-317941</dd></div></dl></div></div>
+  </div>
 </section>
 
 <section class="leaders" id="leaders" data-sec data-theme="light">
