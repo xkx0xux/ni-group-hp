@@ -461,6 +461,14 @@ html:not(.js) .hd__menu{display:none}
 .lic__list dt{font-size:var(--t-small);color:var(--mut);letter-spacing:.06em}
 .lic__list dd{margin:0;font-family:var(--serif);font-size:var(--t-body);color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:0;line-height:1.5}
 .lic__list dd span{white-space:nowrap}
+.lic__sub{font-family:var(--mono);font-size:var(--t-label);color:var(--mut);letter-spacing:.14em;line-height:1.9;margin:2rem 0 .5rem}
+.lic__do div{display:grid;grid-template-columns:7.4em minmax(0,1fr);align-items:baseline;column-gap:14px;padding:.72rem 0;border-bottom:1px dotted rgba(28,18,51,.22)}
+.lic__do dt{font-size:var(--t-small);color:var(--mut);letter-spacing:.06em}
+.lic__do dd{margin:0;font-size:var(--t-small);color:var(--ink);line-height:1.85}
+.lic__do dd small{display:block;font-size:inherit;color:var(--mut)}
+.lic__do dd span{display:inline-block}
+.lic__note{font-size:var(--t-small);color:var(--mut);line-height:1.8;margin:.9rem 0 0}
+@media(min-width:901px){.lic__list div:nth-last-child(2):nth-child(odd){border-bottom:0}}
 @media(max-width:900px){.lic{grid-column:1/13}.lic__grp{grid-template-columns:1fr;row-gap:.2rem}.lic__list,.lic__list--one{grid-template-columns:1fr}}
 /* Portrait folios: faces at generous scale; second folio steps down and in. */
 .leaders{padding:4vh var(--gut) 16vh;background:var(--paper)}
@@ -765,7 +773,7 @@ ol.process-diagram{--process-columns:4;display:grid;grid-template-columns:repeat
         {
           "@type": "Organization",
           "name": "株式会社New innovation",
-          "description": "設備工事一式。現場管理から施工まで一気通貫で対応する、NI GROUPの本社。対応エリア＝一都三県・長野県。第一種フロン類充填回収業者登録（神奈川県 神（気水）第1-4981号・東京都 13108382・埼玉県 埼玉県知事 第19120405号・千葉県 12A005255・長野県 2011571）。"
+          "description": "設備工事一式。現場管理から施工まで一気通貫で対応する、NI GROUPの本社。対応エリア＝一都三県・茨城県・長野県。第一種フロン類充填回収業者登録（神奈川県 神（気水）第1-4981号・東京都 13108382・埼玉県 埼玉県知事 第19120405号・千葉県 12A005255・長野県 2011571・茨城県 茨 第13911号）。業務用エアコン・冷蔵機器・冷凍機器のフロン類の充填と回収、充填証明書・回収証明書・引取証明書の交付に対応。"
         },
         {
           "@type": "Organization",
@@ -940,8 +948,8 @@ ol.process-diagram{--process-columns:4;display:grid;grid-template-columns:repeat
         <span class="ln"><span class="w">建物の</span><span class="w">使い心地を</span><span class="w">決める。</span></span>
       </h3>
       <span class="co lm" data-rv="lines" data-delay=".35">株式会社 New innovation<small>Facility</small></span>
-      <p class="para" data-rv="lines" data-delay=".45"><span class="lm">見えないところが、建物の使い心地を決める。設備工事一式を、現場の管理から施工まで一つの窓口でお引き受けします。段取りから仕上げまで自社で担うので、連絡の行き違いや責任のあいまいさが起きにくい。一都三県と長野県で、暮らしと産業の土台を現場の技術で支える、グループの中核を担う本社です。</span></p>
-      <p class="biz-scope">設備工事一式　｜　現場管理から施工まで一気通貫　｜　<span style="white-space:nowrap">対応エリア：一都三県・長野県</span>　｜　第一種フロン類充填回収業者 登録（神奈川・東京・埼玉・千葉・長野）</p>
+      <p class="para" data-rv="lines" data-delay=".45"><span class="lm">見えないところが、建物の使い心地を決める。設備工事一式を、現場の管理から施工まで一つの窓口でお引き受けします。段取りから仕上げまで自社で担うので、連絡の行き違いや責任のあいまいさが起きにくい。一都三県と茨城県・長野県で、暮らしと産業の土台を現場の技術で支える、グループの中核を担う本社です。</span></p>
+      <p class="biz-scope">設備工事一式　｜　現場管理から施工まで一気通貫　｜　<span style="white-space:nowrap">対応エリア：一都三県・茨城県・長野県</span>　｜　第一種フロン類充填回収業者 <span style="white-space:nowrap">登録（神奈川・東京・埼玉・千葉・長野・茨城）</span></p>
       <a class="more" href="#contact" data-rv="wipe" data-delay=".7">相談する <span class="ar">→</span></a>
     </div>
   </article>
@@ -1000,14 +1008,14 @@ ol.process-diagram{--process-columns:4;display:grid;grid-template-columns:repeat
     <span data-rv="lines"><span class="lm">Group companies</span><span class="lm"><em>グループ会社</em> ／ 設備・人材・建設</span></span>
   </div>
   <div class="ledger__tbl" data-rv="rows">
-    <div class="ledger__row"><span class="ledger__line"></span><span class="n">01</span><span class="nm">株式会社 New innovation</span><span class="dm">Facility</span><span class="sv">設備工事一式 ／ 現場管理から施工まで</span><span class="ar">一都三県・長野県</span></div>
+    <div class="ledger__row"><span class="ledger__line"></span><span class="n">01</span><span class="nm">株式会社 New innovation</span><span class="dm">Facility</span><span class="sv">設備工事一式 ／ 現場管理から施工まで</span><span class="ar"><span style="display:inline-block">一都三県・</span><span style="display:inline-block">茨城県・長野県</span></span></div>
     <div class="ledger__row"><span class="ledger__line"></span><span class="n">02</span><span class="nm">株式会社 New bloom</span><span class="dm">HR &amp; BPO</span><span class="sv">BPO ・ 採用支援 ・ 営業支援</span><span class="ar">全国</span></div>
     <div class="ledger__row"><span class="ledger__line"></span><span class="n">03</span><span class="nm">株式会社 New creation</span><span class="dm">Construction</span><span class="sv">外壁 ・ 空調 ・ クリーニング ／ 自社施工</span><span class="ar">一都三県</span></div>
   </div>
   <p class="ledger__foot">株式会社New innovation（NI GROUP 本社）<br>法人番号 3040001130608</p>
   <div class="lic">
     <p class="sl lic__h">Licenses<span>許可・登録</span></p>
-    <div class="lic__grp"><p class="lic__co"><span class="n">01</span>株式会社 New innovation</p><div class="lic__body"><p class="lic__name">第一種フロン類充填回収業者 登録</p><dl class="lic__list"><div><dt>神奈川県</dt><dd><span>神（気水）第1-4981号</span></dd></div><div><dt>東京都</dt><dd><span>13108382</span></dd></div><div><dt>埼玉県</dt><dd><span>埼玉県知事</span> <span>第19120405号</span></dd></div><div><dt>千葉県</dt><dd><span>12A005255</span></dd></div><div><dt>長野県</dt><dd><span>2011571</span></dd></div></dl></div></div>
+    <div class="lic__grp"><p class="lic__co"><span class="n">01</span>株式会社 New innovation</p><div class="lic__body"><p class="lic__name">第一種フロン類充填回収業者 登録</p><dl class="lic__list"><div><dt>神奈川県</dt><dd><span>神（気水）第1-4981号</span></dd></div><div><dt>東京都</dt><dd><span>13108382</span></dd></div><div><dt>埼玉県</dt><dd><span>埼玉県知事</span> <span>第19120405号</span></dd></div><div><dt>千葉県</dt><dd><span>12A005255</span></dd></div><div><dt>長野県</dt><dd><span>2011571</span></dd></div><div><dt>茨城県</dt><dd><span>茨 第13911号</span></dd></div></dl><p class="lic__sub">この登録でできること</p><dl class="lic__do"><div><dt>対象の機器</dt><dd><span>業務用のエアコン、</span><span>冷蔵・冷凍機器</span><small><span>パッケージエアコン、</span><span>ビル用マルチエアコン、</span><span>チラー、</span><span>業務用冷凍冷蔵庫、</span><span>ショーケース、</span><span>製氷機、</span><span>プレハブ冷蔵庫など</span></small></dd></div><div><dt>冷媒の充填</dt><dd><span>設置・整備のときの</span><span>フロン類の充填</span></dd></div><div><dt>冷媒の回収</dt><dd><span>整備のとき、</span><span>機器を廃棄するときの</span><span>フロン類の回収</span><small><span>充填量50kg以上の</span><span>大型機器にも対応</span></small></dd></div><div><dt>対応する冷媒</dt><dd><span>CFC・</span><span>HCFC・</span><span>HFC</span><small><span>R22、</span><span>R410A、</span><span>R404A、</span><span>R407C、</span><span>R32など</span></small></dd></div><div><dt>証明書の交付</dt><dd><span>充填証明書・</span><span>回収証明書・</span><span>引取証明書</span></dd></div><div><dt>対応エリア</dt><dd><span>東京都・</span><span>神奈川県・</span><span>埼玉県・</span><span>千葉県・</span><span>茨城県・</span><span>長野県</span></dd></div></dl><p class="lic__note"><span>家庭用のエアコン・冷蔵庫と、</span><span>カーエアコンは対象外です。</span></p></div></div>
     <div class="lic__grp"><p class="lic__co"><span class="n">02</span>株式会社 New bloom</p><div class="lic__body"><p class="lic__name">有料職業紹介事業 許可</p><dl class="lic__list lic__list--one"><div><dt>許可番号</dt><dd>13-ユ-317941</dd></div></dl></div></div>
   </div>
 </section>
